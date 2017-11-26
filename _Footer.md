@@ -1,1 +1,1 @@
-Oh my god a footer
+This wiki is updated at random depending on project development.
