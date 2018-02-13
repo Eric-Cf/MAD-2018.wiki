@@ -50,7 +50,7 @@ The scanner portion of the app only works on an actual phone where a camera can 
 11. You can log in with facebook within the *Onboarding Pages* or the *Profile Page*. Please use the following login information to see how our app uses facebook friend systems to enhance user experience.
 * Email: dmcallister452@student.fuhsd.org
 * Password: fblaJudgeLogin
-![img_5589](https://user-images.githubusercontent.com/26942890/36135024-3baa4cb4-103d-11e8-9bbd-3068dd2de9d1.PNG)
+![img_5589](https://user-images.githubusercontent.com/26942890/36135024-3baa4cb4-103d-11e8-9bbd-3068dd2de9d1.PNG | height = 400 | width = 200)
 
 12. Below is an example barcode to be used with the scanner.  We encourage you to test it on books around your home or office as well!
 
