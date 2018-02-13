@@ -21,7 +21,7 @@ To run the application on your computer
 ```
 -Mac OS
 -XCode
--Developer signing 
+-Apple Developer Account (free is fine)
 ```
 
 ### Installation and Use
