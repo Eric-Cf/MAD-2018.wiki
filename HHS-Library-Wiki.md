@@ -45,7 +45,7 @@ A step by step series of how to run our project assuming prerequisites are met.
 7. You can now view all the classes and storyboards that go into the application.
 8. [Make sure xcode is opening a simulator of a valid and modern iPhone.]
 ![proj8](https://user-images.githubusercontent.com/26942890/36135164-3fcf4f0a-103e-11e8-9202-9f1eb4d07472.png)
-9. To directly download the app onto your phone, plug your own phone into the computer and select your phone to download the app on your phone.
+9. To directly download the app onto your phone, plug your own phone into the computer and select your phone to download the app on your phone. You may have to approve the application on your iPhone.
 10. After the application opens, log in with school id “1234567” and password “test.”
 11. Feel free to browse the app!
 The scanner portion of the app only works on an actual phone where a camera can be accessed.
