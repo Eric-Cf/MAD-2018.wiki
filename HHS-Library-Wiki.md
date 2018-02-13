@@ -40,26 +40,29 @@ A step by step series of how to run our project assuming prerequisites are met.
 ![proj4](https://user-images.githubusercontent.com/26942890/36134994-086cf360-103d-11e8-93b8-e301b817adca.png)
 5. It may say “Failed to create provisioning profile.”
 ![proj5](https://user-images.githubusercontent.com/26942890/36135007-1d194c96-103d-11e8-9f75-c50c5a08c301.png)
-6. [Edit the bundle identifier by adding a number to the end and click “Try Again”](Pictures/Proj6.png)
-7. [You can now view all the classes and storyboards that go into the application](Pictures/Proj7.png)
-8. [Make sure xcode is creating a simulator of a valid iphone version.](Pictures/Proj8.png) 
-If you wanted, you could plug your own phone into the computer and select your phone to download the app on your phone.
-9. [After the application opens, log in with school id “1234567” and password “test”](Pictures/Proj9.png)
-10. [Feel free to browse the app!](Pictures/Proj10.png)
+6. Edit the bundle identifier by adding a number to the end and click “Try Again.”
+![proj6](https://user-images.githubusercontent.com/26942890/36135146-285446a0-103e-11e8-806c-633dc165cd75.png)
+7. You can now view all the classes and storyboards that go into the application.
+8. [Make sure xcode is opening a simulator of a valid and modern iPhone.]
+![proj8](https://user-images.githubusercontent.com/26942890/36135164-3fcf4f0a-103e-11e8-9202-9f1eb4d07472.png)
+9. To directly download the app onto your phone, plug your own phone into the computer and select your phone to download the app on your phone.
+10. After the application opens, log in with school id “1234567” and password “test.”
+11. Feel free to browse the app!
 The scanner portion of the app only works on an actual phone where a camera can be accessed.
-11. You can log in with facebook within the *Onboarding Pages* or the *Profile Page*. Please use the following login information to see how our app uses facebook friend systems to enhance user experience.
+12. You can log in with facebook within the *Onboarding Pages* or the *Profile Page*. Please use the following login information to see how our app uses facebook friend systems to enhance user experience.
 * Email: dmcallister452@student.fuhsd.org
 * Password: fblaJudgeLogin
 ![img_5589](https://user-images.githubusercontent.com/26942890/36135024-3baa4cb4-103d-11e8-9bbd-3068dd2de9d1.PNG)
-Onboarding Page
+Onboarding Page On First Launch
 
-12. Below is an example barcode to be used with the scanner.  We encourage you to test it on books around your home or office as well!
+13. Below is an example barcode to be used with the scanner.  We encourage you to test it on books around your home or office as well!
 
 ![barcode](https://user-images.githubusercontent.com/26942890/36134449-b9bf6b56-1039-11e8-91f7-18aed490d548.gif)
 
 ## Key Features
 
 * Robust backend relational database to store information
+* Book barcode scanner using RESTful APIs to generate book information
 * Well commented database access code
 * Checkout with your phone for ease of access
 * Intelligent keyword search algorithm to look for books
