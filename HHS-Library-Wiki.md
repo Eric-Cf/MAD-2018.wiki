@@ -31,10 +31,11 @@ To run the application on your computer
 A step by step series of how to run our project assuming prerequisites are met.
 **Click any of the steps to view an image example of the step**
 
-1. [Open Xcode]
-2. [Locate the submission folder and enter the MAD folder inside, clicking on the MAD.xcworkspace file]
+1. Open Xcode and select "Open another project..."
+2. Locate the submission folder and enter the MAD folder inside, clicking on the white MAD.xcworkspace file
 ![proj2](https://user-images.githubusercontent.com/26942890/36134916-905621ee-103c-11e8-9621-bcb171868d55.png)
-3. [After clicking open, click on the uppermost blue MAD file. You may see some red errors](Pictures/Proj3.png)
+3. After clicking open, click on the uppermost blue MAD file. You may see some red errors.
+![proj3](https://user-images.githubusercontent.com/26942890/36134969-dc8501b6-103c-11e8-9f1c-d5ca45dbf508.png)
 4. [Change the provisioning profile to your own developer account](Pictures/Proj4.png)
 5. [It might say “Failed to create provisioning profile”](Pictures/Proj5.png)
 6. [Edit the bundle identifier by adding a number to the end and click “Try Again”](Pictures/Proj6.png)
