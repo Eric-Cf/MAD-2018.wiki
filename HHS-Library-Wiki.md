@@ -47,7 +47,8 @@ The scanner portion of the app only works on an actual phone where a camera can 
 
 * Email: dmcallister452@student.fuhsd.org
 * Password: fblaJudgeLogin
-
+12. Below is an example barcode to be used with the scanner.  We encourage you to test it on books around your home or office as well!
+![barcode](https://user-images.githubusercontent.com/26942890/36134449-b9bf6b56-1039-11e8-91f7-18aed490d548.gif)
 
 ## Key Features
 
