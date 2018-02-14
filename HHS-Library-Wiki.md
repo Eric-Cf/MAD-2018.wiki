@@ -54,6 +54,7 @@ Support: iPhones with iOS 9.0 or newer, most iPads should be able to run the app
 * MSCLSWRF
 
 If the first code you select is unavailable, it was most likely entered by another adjudicator. If this is the case, please try one of the other provided codes.
+
 4. Download the application and enjoy.
 * Note: TestFlight has been having documented issues recently. If the application does not work on your device, follow the installation and use instructions. 
 
