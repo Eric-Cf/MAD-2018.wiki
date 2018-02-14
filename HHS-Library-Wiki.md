@@ -3,7 +3,9 @@ HHS Mobile App Development
 
 *By Eric Cheng, David McAllister, and Lily Li*
 
-This app is designed to provide a mobile interface that works alongside a stable backend database structure to provide users with information about available books, their holds, and their checkouts. Additionally, it implements a scanner API to allow users to checkout books with their phone cameras. The app was developed in conjunction with Homestead High School's library to ensure our app would be useful in a real world situation.
+View the most recent ReadMe with image-filled installation instructions: https://github.com/Eric-Cf/MAD-2018/wiki
+
+The Homestead High School Library App is designed to provide a mobile interface that works alongside a stable backend database structure to provide users with information about available books, their holds, and their checkouts. Additionally, it implements a scanner that connects to web APIs in order to allow users to discover and hold books with their phone cameras. The app was developed in conjunction with Homestead High School's library to ensure our app would be useful in a real world situation.
 
 ## Getting Started
 
@@ -24,6 +26,12 @@ To run the application on your computer
 -XCode
 -Developer signing 
 ```
+
+### Downloading on Personal Device with Apple's Testflight
+![testFlightIcon](https://developer.apple.com/assets/elements/icons/testflight/testflight-128x128_2x.png)
+
+Follow this process to get HHS Library running on your personal device
+
 
 ### Installation and Use
 
