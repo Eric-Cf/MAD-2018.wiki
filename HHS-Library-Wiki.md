@@ -37,6 +37,7 @@ To run the application on your personal device
 
 ### Downloading on Personal Device with Apple's Testflight
 ![testFlightIcon](https://developer.apple.com/assets/elements/icons/testflight/testflight-128x128_2x.png)
+
 TestFlight Logo
 
 Follow this process to get HHS Library running on your personal device.
@@ -51,6 +52,7 @@ Support: iPhones with iOS 9.0 or newer, most iPads should be able to run the app
 * RHHSVPGP
 * GQVKMLPM
 * MSCLSWRF
+
 If the first code you select is unavailable, it was most likely entered by another adjudicator. If this is the case, please try one of the other provided codes.
 4. Download the application and enjoy.
 * Note: TestFlight has been having documented issues recently. If the application does not work on your device, follow the installation and use instructions. 
