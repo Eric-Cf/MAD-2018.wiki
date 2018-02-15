@@ -106,11 +106,17 @@ Onboarding Page On First Launch
 14. If you ever run into any issues, submit a bug report at the bottom of the "My Books" page.
 
 ## Logging in
+
 Application login credentials
+
 * Student ID: "1234567"
 * Password: "test"
+
 Facebook login credentials
+
 * Email: dmcallister452@student.fuhsd.org
+* Password: fblaJudgeLogin
+
 
 ## Database Structure
 
