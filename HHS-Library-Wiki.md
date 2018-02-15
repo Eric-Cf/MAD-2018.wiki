@@ -3,8 +3,6 @@ HHS Mobile App Development
 
 *By Eric Cheng, David McAllister, and Lily Li*
 
-View the most recent ReadMe with image-filled installation instructions: https://github.com/Eric-Cf/MAD-2018/wiki
-
 The Homestead High School Library App mobilizes and modernizes the outdated library experience.  This beautiful and intuitive application allows students to manage their holds and checkouts while browsing book recommendations from librarians and friends.  HHS Library's implementation of the Facebook Graph API directly connects students to their friends, displaying their favorite recent reads.  In addition, a powerful book-scanning feature utilizing computer vision and web services enables users to scan the back of any book to view book information and reviews.  If it is available in the library, students can even hold the book from the same page and check out once they are ready.  HHS Library puts all these advanced features at the fingertips of students, while being backed by industry-standard security technology.  Welcome to the library for the mobile age!
 
 This application was programmed entirely in Apple's Swift language. The backend was developed using MySQL and PHP.
