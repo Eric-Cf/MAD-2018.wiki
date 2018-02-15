@@ -3,13 +3,28 @@ HHS Mobile App Development
 
 *By Eric Cheng, David McAllister, and Lily Li*
 
-The Homestead High School Library App is designed to provide a mobile interface that works alongside a stable backend database structure to provide users with information about available books, their holds, and their checkouts. Additionally, it implements a scanner that connects to web APIs in order to allow users to discover and hold books with their phone cameras. The app was developed in conjunction with Homestead High School's library to ensure our app would be useful in a real world situation.
+View the most recent ReadMe with image-filled installation instructions: https://github.com/Eric-Cf/MAD-2018/wiki
 
-This application was programmed entirely in Apple's Swift language.
+The Homestead High School Library App mobilizes and modernizes the outdated library experience.  This beautiful and intuitive application allows students to manage their holds and checkouts while browsing book recommendations from librarians and friends.  HHS Library's implementation of the Facebook Graph API directly connects students to their friends, displaying their favorite recent reads.  In addition, a powerful book-scanning feature utilizing computer vision and web services enables users to scan the back of any book to view book information and reviews.  If it is available in the library, students can even hold the book from the same page and check out once they are ready.  HHS Library puts all these advanced features at the fingertips of students, while being backed by industry-standard security technology.  Welcome to the library for the mobile age!
+
+This application was programmed entirely in Apple's Swift language. The backend was developed using MySQL and PHP.
+
+## Key Features
+
+* Robust backend relational database to store information
+* Book barcode scanner using RESTful APIs to generate book information
+* Well commented database access code
+* Checkout with your phone for ease of access
+* Intelligent keyword search algorithm to look for books
+* Hold system that lets you reserve a book to pick up later
+* Customized map to identify book locations
+* Bug reporting to enable continuous development
+* Smart resource management to reduce database calls and memory leaks
+* Facebook integration to allow for a social aspect to our application
 
 ## Getting Started
 
-Download Xcode to run the testing environment. You can view the code, but you need a developer account to sign the instance to run on your computer. 
+Download Xcode to run the testing environment. You can view the code, but you need a developer account to sign the instance to run on your computer.
 Alternatively, you can download the app off of "TestFlight" onto your phone to run the app on your phone.
 
 ### Prerequisites
@@ -24,7 +39,7 @@ To run the application on your computer
 ```
 -Mac OS
 -XCode
--Developer signing 
+-Developer signing
 ```
 
 To run the application on your personal device
@@ -53,8 +68,9 @@ Support: iPhones with iOS 9.0 or newer, most iPads should be able to run the app
 
 If the first code you select is unavailable, it was most likely entered by another adjudicator. If this is the case, please try one of the other provided codes.
 
+3. Login to the application and Facebook with the credentials provided in the "logging in" section below.
 4. Download the application and enjoy.
-* Note: TestFlight has been having documented issues recently. If the application does not work on your device, follow the installation and use instructions. 
+* Note: TestFlight has been having documented issues recently. If the application does not work on your device, follow the installation and use instructions.
 
 ### Installation and Use
 
@@ -75,38 +91,30 @@ A step by step series of how to run our project assuming prerequisites are met.
 8. [Make sure xcode is opening a simulator of a valid and modern iPhone.]
 ![proj8](https://user-images.githubusercontent.com/26942890/36135164-3fcf4f0a-103e-11e8-9202-9f1eb4d07472.png)
 9. To directly download the app onto your phone, plug your own phone into the computer and select your phone to download the app on your phone. You may have to approve the application on your iPhone.
-10. After the application opens, log in with school id “1234567” and password “test.”
-11. Feel free to browse the app!
-The scanner portion of the app only works on an actual phone where a camera can be accessed.
-12. You can log in with facebook within the *Onboarding Pages* or the *Profile Page*. Please use the following login information to see how our app uses facebook friend systems to enhance user experience.
-* Email: dmcallister452@student.fuhsd.org
-* Password: fblaJudgeLogin
+10. After the application opens, log in with school ID and password.  Judge credentials are available below in the "logging in" section.
+11. You can log in with facebook within the *Onboarding Pages* or the *Profile Page*.  Judge credentials are available below in the "logging in" section.
 ![img_5589](https://user-images.githubusercontent.com/26942890/36135024-3baa4cb4-103d-11e8-9bbd-3068dd2de9d1.PNG)
 Onboarding Page On First Launch
 
+12. Feel free to browse the app!
+The scanner portion of the app only works on an actual phone where a camera can be accessed.
 13. Below is an example barcode to be used with the scanner.  We encourage you to test it on books around your home or office as well!
 
-     ![barcode](https://user-images.githubusercontent.com/26942890/36134449-b9bf6b56-1039-11e8-91f7-18aed490d548.gif)
+![barcode](https://user-images.githubusercontent.com/26942890/36134449-b9bf6b56-1039-11e8-91f7-18aed490d548.gif)
 
 14. If you ever run into any issues, submit a bug report at the bottom of the "My Books" page.
 
-## Key Features
-
-* Robust backend relational database to store information
-* Book barcode scanner using RESTful APIs to generate book information
-* Well commented database access code
-* Checkout with your phone for ease of access
-* Intelligent keyword search algorithm to look for books
-* Hold system that lets you reserve a book to pick up later
-* Customized map to identify book locations
-* Bug reporting to enable continuous development
-* Smart resource management to reduce database calls and memory leaks
-* Facebook integration to allow for a social aspect to our application
+## Logging in
+Application login credentials
+* Student ID: "1234567"
+* Password: "test"
+Facebook login credentials
+* Email: dmcallister452@student.fuhsd.org
 
 ## Database Structure
 
 Database is a relational MySQL database running the InnoDB engine. It uses various foreign key checks to ensure the integrity of the data and eliminate potential errors in database calls.
-[You can see our design schema here](https://eric-cf.github.io/MAD-2018/) 
+[You can see our design schema here](https://eric-cf.github.io/MAD-2018/)
 
 ## Deployment
 
