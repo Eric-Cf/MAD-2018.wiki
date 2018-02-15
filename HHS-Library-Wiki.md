@@ -97,7 +97,8 @@ A step by step series of how to run our project assuming prerequisites are met.
 Onboarding Page On First Launch
 
 12. Feel free to browse the app!
-The scanner portion of the app only works on an actual phone where a camera can be accessed.
+
+* Please note that the scanner portion of the app only works on an actual phone where a camera can be accessed.
 13. Below is an example barcode to be used with the scanner.  We encourage you to test it on books around your home or office as well!
 
 ![barcode](https://user-images.githubusercontent.com/26942890/36134449-b9bf6b56-1039-11e8-91f7-18aed490d548.gif)
