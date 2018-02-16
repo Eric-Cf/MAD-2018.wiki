@@ -11,10 +11,14 @@ This application was programmed entirely in Apple's Swift language. The backend 
 - [Key Features](#key-features)
 - [Getting Started](#getting-started)
 - [Prerequisites](#prerequisites)
-- [Running on your personal device](#downloading-on-personal-device-with-apple-testflight)
-- [Key Features](#key-features)
-- [Key Features](#key-features)
-- [Key Features](#key-features)
+- [Running on Your Personal iOS Device](#downloading-on-personal-device-with-apple-testflight)
+- [Installation and Use with Xcode](#installation-and-use)
+- [Logging In](#loggin-in)
+- [Program Technical Information](#database-structure)
+- [Authors and License](#authors)
+- [Acknowledgements](#acknowledgements)
+- [Copyright Information](#copyright-information)
+
 
 ## Key Features
 
@@ -32,12 +36,23 @@ This application was programmed entirely in Apple's Swift language. The backend 
 ## Getting Started
 The following are the best ways to test HHS Library given your access to certain devices.
 
-### Mac OS device
+### Mac OS Computer
 Download XCode from the Mac App Store and create a free developer account on [Apple's Developer Portal](developer.apple.com)
 * XCode is a large download so you can [test HHS Library on your personal Apple device](#downloading-on-personal-device-with-apple-testflight) with TestFlight in the meantime.
-Download Xcode to run the testing environment. You can view the code, but you need a developer account to sign the instance to run on your computer.
-Alternatively, you can download the app off of "TestFlight" onto your phone to run the app on your phone.
 
+Once you are done downloading XCode, consult the [Installation and Use](#installation-and-use) section of this ReadMe.
+
+###Windows and iPhone
+The best solution for adjudicators with a Windows and iOS device is to open the code on a text editor (we recommend Atom or Sublime Text) in Windows and test app functionality on a personal iOS device.
+* Download link to [Atom Text Editor](https://atom.io)
+* Download link to [Sublime Text Editor](https://www.sublimetext.com)
+Install HHS Library on your personal device with [these instructions](#downloading-on-personal-device-with-apple-testflight).
+
+###Windows Without an iOS Device
+The only way to view Swift code on a Windows device is through a text editor. These will not be able to build the project, but coding style and class structure is visible. Our code compiles without warnings or errors.
+* Download link to [Atom Text Editor](https://atom.io)
+* Download link to [Sublime Text Editor](https://www.sublimetext.com)
+To experience the app in use, please watch this video showing the application in use.
 
 ### Prerequisites
 
@@ -83,6 +98,8 @@ If the first code you select is unavailable, it was most likely entered by anoth
 3. Login to the application and Facebook with the credentials provided in the "logging in" section below.
 4. Download the application and enjoy.
 * Note: TestFlight has been having documented issues recently. If the application does not work on your device, follow the installation and use instructions.
+
+If the TestFlight service is unavailable or the provided codes have all been claimed, a video demonstrating the functionality of HHS Library is available here.
 
 ### Installation and Use
 
@@ -152,14 +169,14 @@ This application is supported by a server side script, so any user just has to c
 ## Authors
 
 * **Eric Cheng** - *Database and Backend* - [Eric-Cf](https://github.com/Eric-Cf)
-* **David McAllister** - *UI design and Implementation* - [mcallisterdavid](https://github.com/mcallisterdavid)
+* **David McAllister** - *UI Design and Implementation* - [mcallisterdavid](https://github.com/mcallisterdavid)
 * **Lily Li** - *Login and Code Deployment* - [lilyli333](https://github.com/lilyli333)
 
 ## License
 
 This project is licensed under the GNU Lesser General Public License v3.0 - see the [LICENSE.md](LICENSE.md) file for details
 
-## Acknowledgments
+## Acknowledgements
 
 * Thanks to Stanford Mobile App Development course for iOS app development learning resources
 * Thanks to Mr. Kuramoto, the San Mateo Library branch manager, for answering our questions about library operations
