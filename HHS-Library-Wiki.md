@@ -11,7 +11,7 @@ This application was programmed entirely in Apple's Swift language. The backend 
 - [Key Features](#key-features)
 - [Getting Started](#getting-started)
 - [Prerequisites](#prerequisites)
-- [Running on your personal device](#downloading-on-personal-device-with-apple's-testflight)
+- [Running on your personal device](#downloading-on-personal-device-with-apple-testflight)
 - [Key Features](#key-features)
 - [Key Features](#key-features)
 - [Key Features](#key-features)
@@ -33,7 +33,7 @@ This application was programmed entirely in Apple's Swift language. The backend 
 The following are the best ways to test HHS Library given your access to certain devices.
 ### Mac OS device
 Download XCode from the Mac App Store and create a free developer account on [Apple's Developer Portal](developer.apple.com)
-* XCode is a large download so you can [test HHS Library on your personal Apple device](#downloading-on-personal-device-with-apple's-testflight) with TestFlight in the meantime.
+* XCode is a large download so you can [test HHS Library on your personal Apple device](#downloading-on-personal-device-with-apple-testflight) with TestFlight in the meantime.
 Download Xcode to run the testing environment. You can view the code, but you need a developer account to sign the instance to run on your computer.
 Alternatively, you can download the app off of "TestFlight" onto your phone to run the app on your phone.
 
@@ -59,7 +59,7 @@ To run the application on your personal device
 -TestFlight application (available on the App Store)
 ```
 
-### Downloading on Personal Device with Apple's Testflight
+### Downloading on Personal Device with Apple Testflight
 ![testFlightIcon](https://developer.apple.com/assets/elements/icons/testflight/testflight-128x128_2x.png)
 
 TestFlight Logo
