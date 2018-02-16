@@ -7,6 +7,9 @@ The Homestead High School Library App mobilizes and modernizes the outdated libr
 
 This application was programmed entirely in Apple's Swift language. The backend was developed using MySQL and PHP.
 
+### Table of Contents
+- [Introduction](#Key Features)
+
 ## Key Features
 
 * Robust backend relational database to store information
