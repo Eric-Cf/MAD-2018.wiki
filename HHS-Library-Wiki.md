@@ -43,14 +43,14 @@ Download XCode from the Mac App Store and create a free developer account on [Ap
 Once you are done downloading XCode, consult the [Installation and Use](#installation-and-use) section of this ReadMe.
 
 
-###Windows and iPhone
+### Windows and iPhone
 The best solution for adjudicators with a Windows and iOS device is to open the code on a text editor (we recommend Atom or Sublime Text) in Windows and test app functionality on a personal iOS device.
 * Download link to [Atom Text Editor](https://atom.io)
 * Download link to [Sublime Text Editor](https://www.sublimetext.com)
 Install HHS Library on your personal device with [these instructions](#downloading-on-personal-device-with-apple-testflight).
 
 
-###Windows Without an iOS Device
+### Windows Without an iOS Device
 The only way to view Swift code on a Windows device is through a text editor. These will not be able to build the project, but coding style and class structure is visible. Our code compiles without warnings or errors.
 * Download link to [Atom Text Editor](https://atom.io)
 * Download link to [Sublime Text Editor](https://www.sublimetext.com)
