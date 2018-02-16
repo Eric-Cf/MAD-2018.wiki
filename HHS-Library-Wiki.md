@@ -31,6 +31,7 @@ This application was programmed entirely in Apple's Swift language. The backend 
 
 ## Getting Started
 The following are the best ways to test HHS Library given your access to certain devices.
+
 ### Mac OS device
 Download XCode from the Mac App Store and create a free developer account on [Apple's Developer Portal](developer.apple.com)
 * XCode is a large download so you can [test HHS Library on your personal Apple device](#downloading-on-personal-device-with-apple-testflight) with TestFlight in the meantime.
