@@ -8,7 +8,13 @@ The Homestead High School Library App mobilizes and modernizes the outdated libr
 This application was programmed entirely in Apple's Swift language. The backend was developed using MySQL and PHP.
 
 ### Table of Contents
-- [Introduction](#key-features)
+- [Key Features](#key-features)
+- [Getting Started](#getting-started)
+- [Prerequisites](#prerequisites)
+- [Running on your personal device](#downloading-on-personal-device-with-apple's-testflight)
+- [Key Features](#key-features)
+- [Key Features](#key-features)
+- [Key Features](#key-features)
 
 ## Key Features
 
@@ -24,9 +30,13 @@ This application was programmed entirely in Apple's Swift language. The backend 
 * Facebook integration to allow for a social aspect to our application
 
 ## Getting Started
-
+The following are the best ways to test HHS Library given your access to certain devices.
+### Mac OS device
+Download XCode from the Mac App Store and create a free developer account on [Apple's Developer Portal](developer.apple.com)
+* XCode is a large download so you can [test HHS Library on your personal Apple device](#downloading-on-personal-device-with-apple's-testflight) with TestFlight in the meantime.
 Download Xcode to run the testing environment. You can view the code, but you need a developer account to sign the instance to run on your computer.
 Alternatively, you can download the app off of "TestFlight" onto your phone to run the app on your phone.
+
 
 ### Prerequisites
 
