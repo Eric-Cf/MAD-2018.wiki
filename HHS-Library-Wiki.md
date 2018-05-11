@@ -1,7 +1,7 @@
 # MAD-2018
 HHS Mobile App Development
 
-*By Eric Cheng, David McAllister, and Lily Li*
+*By Eric Cheng and David McAllister*
 
 View the most recent ReadMe with image-filled installation instructions: https://github.com/Eric-Cf/MAD-2018
 
@@ -45,7 +45,7 @@ The only way to view Swift code on a Windows device is through a text editor. Th
 * Download link to [Atom Text Editor](https://atom.io)
 * Download link to [Sublime Text Editor](https://www.sublimetext.com).   
 To experience the app in use, please watch this video showing the application in use:    
-[https://youtu.be/gyWMiTwOpqE](https://youtu.be/gyWMiTwOpqE)
+[https://github.com/Eric-Cf/MAD-2018/wiki/TestFlight-and-YouTube-Video-Information](https://github.com/Eric-Cf/MAD-2018/wiki/TestFlight-and-YouTube-Video-Information)
 
 ### Prerequisites
 
@@ -78,15 +78,10 @@ Support: iPhones with iOS 9.0 or newer, most iPads should be able to run the app
 
 1. Download Apple's official TestFlight application from the App Store
 2. Continue through introduction pages until page with "Redeem" in upper right-hand corner appears
-3. Select "Redeem" and enter one of the following codes into the text box
-* TGRLSDVF
-* ZZXDZWXX
-* FPHJGVQF
-* RHHSVPGP
-* GQVKMLPM
-* MSCLSWRF
+3. Select "Redeem" and enter one of the codes on the linked page into the text box
+*[https://github.com/Eric-Cf/MAD-2018/wiki/TestFlight-and-YouTube-Video-Information](https://github.com/Eric-Cf/MAD-2018/wiki/TestFlight-and-YouTube-Video-Information)
 
-If the first code you select is unavailable, it was most likely entered by another adjudicator. If this is the case, please try one of the other provided codes.
+If the first code you select is unavailable, it was most likely entered by another adjudicator or has expired. If this is the case, please try one of the other provided codes.
 
 4. Download the application and enjoy.
 * Note: TestFlight has been having documented issues recently. If the application does not work on your device, follow the installation and use instructions.
@@ -160,9 +155,8 @@ This application is supported by a server side script, so any user just has to c
 
 ## Authors
 
-* **Eric Cheng** - *Database and Backend* - [Eric-Cf](https://github.com/Eric-Cf)
-* **David McAllister** - *UI design and Implementation* - [mcallisterdavid](https://github.com/mcallisterdavid)
-* **Lily Li** - *Login and Code Deployment* - [lilyli333](https://github.com/lilyli333)
+* **Eric Cheng** - *Database Structure and Backend* - [Eric-Cf](https://github.com/Eric-Cf)
+* **David McAllister** - *UI design and API functionality* - [mcallisterdavid](https://github.com/mcallisterdavid)
 
 ## License
 
